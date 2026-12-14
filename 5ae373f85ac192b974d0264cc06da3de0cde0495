@@ -1,0 +1,12 @@
+[
+  {
+    "SourceBranch": "wip/ms@checkpoint",
+    "TargetBranch": "master",
+    "CreateMergeRequest": false,
+    "CreatedAt": "2026-12-14T16:03:53.0146739+01:00",
+    "Author": "Mathieu Schroeter <mathieu@schroetersa.ch>",
+    "TargetSha": "5ae373f85ac192b974d0264cc06da3de0cde0495",
+    "Orphan": false,
+    "BundleName": "yeti"
+  }
+]
